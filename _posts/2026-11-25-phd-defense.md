@@ -8,8 +8,6 @@ tags: phd data-wrangling
 categories: talks
 ---
 
-Slides from my PhD final oral examination at the University of Alberta, supervised by Davood Rafiei.
-
 The thesis is about preparing messy data from a few examples, first by learning transformation rules and then by giving language models the right context.
 
 <!-- Same viewer as the resume page, but the slides live in this repo, so
