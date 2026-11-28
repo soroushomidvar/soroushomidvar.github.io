@@ -31,7 +31,7 @@ Ph.D. candidate in <a href="http://www.cs.ualberta.ca">Computing Science</a> at 
 ## Recent Publications
 
 <div align="justify">
-<b>EdgeLM: Edge Demonstrations for Language Models' Table Understanding.</b> <i>Soroush Omidvartehrani</i>, Mohammadamin Habibollah, Mohammadreza Daviran, Davood Rafiei. Conference of the European Chapter of the Association for Computational Linguistics (EACL) 2027. (submitted) <br><br>
+<b>EdgeLM: Edge Demonstrations for Language Models' Table Understanding.</b> <i>Soroush Omidvartehrani</i>, Mohammadamin Habibollah, Mohammadreza Daviran, Davood Rafiei. ACL Rolling Review (ARR) (submitted). <br><br>
 
 <b>LDI: Localized Data Imputation for Text-Rich Tables.</b> <i>Soroush Omidvartehrani</i>, Davood Rafiei. Tabular Data Analysis (TaDA) Workshop @ VLDB 2026, Boston, USA. <br><br>
 
@@ -60,7 +60,7 @@ Last update: Aug 2026
 {% include ask.liquid %}
 
 <div align="justify">
-Last update: Aug 2026
+Last update: Nov 2026
 </div>
 
 <!---
