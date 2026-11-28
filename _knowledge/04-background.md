@@ -31,7 +31,7 @@ Soroush Omidvartehrani's academic and professional background: where he studied,
 
 ## Education {#education}
 
-Soroush is a Ph.D. candidate in Computing Science at the University of Alberta in Edmonton, Canada, where he started in 2022. His graduate GPA there is 4.0.
+Soroush did his Ph.D. in Computing Science at the University of Alberta in Edmonton, Canada, starting in 2022 and defending in November 2026. His graduate GPA there is 4.0.
 
 Before Alberta he studied at Ferdowsi University of Mashhad in Iran: an M.Sc. in Computer Engineering from 2017 to 2021, where he ranked 3rd in his cohort and won the Best M.Sc. Thesis Award, and a B.Sc. in Computer Engineering from 2013 to 2017, where he ranked 2nd and was admitted directly to the M.Sc. programme without sitting the entrance qualification exam.
 
@@ -39,13 +39,13 @@ His coursework at Alberta includes Modern Database Searches (A+) and Introductio
 
 ## Advisor and research group {#advisor}
 
-Soroush is advised by Dr. Davood Rafiei at the University of Alberta. He has been a member of the Data and Language Intelligence (DaLI) Lab in the Department of Computing Science since 2022.
+Soroush was advised by Dr. Davood Rafiei at the University of Alberta. He has been a member of the Data and Language Intelligence (DaLI) Lab in the Department of Computing Science since 2022.
 
 Most of his published work is joint with Davood Rafiei, and several papers are also co-authored with Arash Dargahi Nobari, a colleague in the same group. Earlier work in Iran came out of the IP-PBX Lab (2019 to 2022) and the Cognitive Computing Lab, or CCL (2016 to 2019), both at Ferdowsi University of Mashhad, where he worked with Dr. Mohammad Hossein Yaghmaee Moghaddam and Dr. Haleh Amintoosi.
 
 ## Industry experience {#employment}
 
-Since 2025 Soroush has worked as a Data Scientist at Dodona Data in Toronto, Canada, alongside his doctoral research.
+Since 2025 Soroush has worked as a Data Scientist at Dodona Data in Toronto, Canada, a role he took on during his Ph.D.
 
 From 2019 to 2022 he was Project Manager at the IP-PBX Type Approval Lab in Mashhad, Iran.
 

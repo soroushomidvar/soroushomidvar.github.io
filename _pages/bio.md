@@ -24,7 +24,7 @@ latest_posts:
 ---
 
 <div align="justify">
-Ph.D. candidate in <a href="http://www.cs.ualberta.ca">Computing Science</a> at the <a href="http://www.ualberta.ca">University of Alberta</a>, working on example-driven data wrangling. Specifically, I study how much a system can learn from a handful of well-chosen examples and how to carry what it learns across the rest of the data. I also work remotely as a Data Scientist at <a href="https://dodonadata.ai/">Dodona Data</a> in Toronto.
+I recently defended my Ph.D. in <a href="http://www.cs.ualberta.ca">Computing Science</a> at the <a href="http://www.ualberta.ca">University of Alberta</a> on example-driven data wrangling. Specifically, I study how much a system can learn from a handful of well-chosen examples and how to carry what it learns across the rest of the data. I also work remotely as a Data Scientist at <a href="https://dodonadata.ai/">Dodona Data</a> in Toronto.
 </div>
 <br>
 
