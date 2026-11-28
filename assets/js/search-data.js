@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/card/";
           },
-        },{id: "post-edgelm-edge-demonstrations-for-language-models-39-table-understanding",
+        },{id: "post-data-wrangling-by-example-from-rule-synthesis-to-contextual-reasoning-phd-defense",
+      
+        title: "Data Wrangling by Example: From Rule Synthesis to Contextual Reasoning (PhD Defense)",
+      
+      description: "Slides from my PhD final oral examination",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/posts/phd-defense/";
+        
+      },
+    },{id: "post-edgelm-edge-demonstrations-for-language-models-39-table-understanding",
       
         title: "EdgeLM: Edge Demonstrations for Language Models&#39; Table Understanding",
       
