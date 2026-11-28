@@ -8,8 +8,6 @@ tags: phd data-wrangling
 categories: talks
 ---
 
-The thesis is about preparing messy data from a few examples, first by learning transformation rules and then by giving language models the right context.
-
 <!-- Same viewer as the resume page, but the slides live in this repo, so
      GitHub Pages serves them same-origin as application/pdf and a plain
      <iframe> renders them without the fetch-and-Blob workaround. -->
