@@ -76,7 +76,7 @@ def build_vcard():
         "N:Omidvartehrani;Soroush;;;",
         "FN:Soroush Omidvartehrani",
         "NICKNAME:Soroush",
-        f"TITLE:{escape('Ph.D. (defended), Computing Science')}",
+        f"TITLE:{escape('Ph.D., Computing Science')}",
         f"ORG:{escape('University of Alberta')};{escape('Department of Computing Science')}",
         "EMAIL;type=INTERNET;type=WORK;type=pref:s.omidvartehrani@ualberta.ca",
         f"URL;type=pref:{SITE_URL}",

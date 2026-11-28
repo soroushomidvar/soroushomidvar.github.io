@@ -129,7 +129,7 @@ pitch:
     />
 
     <div class="card-name">Soroush Omidvartehrani</div>
-    <div class="card-role">Ph.D. (defended), Computing Science</div>
+    <div class="card-role">Ph.D., Computing Science</div>
     <div class="card-org">University of Alberta</div>
 
     {% if page.pitch %}
